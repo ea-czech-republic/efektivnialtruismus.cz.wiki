@@ -1,4 +1,4 @@
-# Some notes on deployment
+# Deployment
 
 # DNS records
 
