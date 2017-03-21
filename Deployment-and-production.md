@@ -43,3 +43,6 @@ then put these in ~/.config, build gdrive by `go get github.com/prasmussen/gdriv
 ```
 gdrive --service-account eacr-gdrive-creds.json list --query " '0BwgpG_Gt2nWnTG4zQ1NlYnI2VTA' in parents"
 ```
+
+# Notes
+When you change static files on production, you should call `./manage.py collectstatic`. 
