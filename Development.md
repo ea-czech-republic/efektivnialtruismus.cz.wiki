@@ -8,10 +8,10 @@ For the first run, the script `bin/init-run.sh` is prepared for you. You need to
 Now you should be up and running on `127.0.0.1:8000`. You can sign in to admin interface on `127.0.0.1:8000/admin` with username (not email) and password you have created above (`createsuperuser` part). When you kill the server by CTRL+C, you can invoke it again by `python manage.py runserver`. 
 
 # Environment
-We have a single setting file and the configuration for different environment (production, beta, development, ...) are set up by appropriate environment variables. For development, you have `bin/dev-env.sh`. You can source all variables from a file by:
+We have a single setting file and the configuration for different environment (production, beta, development, ...) are set up by appropriate environment variables. For development, you have `bin/development-env.sh`. You can source all variables from a file by:
 ```
 set -a
-source bin/dev-env.sh
+source bin/development-env.sh
 set +a
 ```
 and then run a server by `python manage.py runserver` as usual. 
