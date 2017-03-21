@@ -30,10 +30,16 @@ Our domain and DNS records are on wedos.cz under Daniel Hnyk's account.
 We are currently hosted on Daniel Hnyk's Raspberry pi home server. It is lightweight Archlinux ARM. 
 
 # Backups
-Data are backed up to google drive disk and the folder with backups can be shared by e.g. this:
+Data are backed up to google drive disk every day at 2:30 by [this script](https://github.com/ea-czech-republic/efektivnialtruismus.cz/blob/master/bin/backup_website_data.sh).  The folder with backups can be shared by e.g. this:
 
 ```
 gdrive --service-account eacr-gdrive-creds.json share --type user --email "daniel.hnyk@efektivni-altruismus.cz" --role writer 0BwgpG_Gt2nWnTG4zQ1NlYnI2VTA
 ```
 
-only those with the credentials `json` file (currently only me, Daniel Hnyk) can manage sharing and download data.
+Only those with the credentials `json` file (currently only me, Daniel Hnyk) can manage sharing and download data.
+
+I had to create new project in google console, enable API for google drive and export credentials in JSON
+then put these in ~/.config, build gdrive by `go get github.com/prasmussen/gdrive` and then use as is above. One more step was to create directory (see docs of gdrive). To list backups use:
+```
+gdrive --service-account eacr-gdrive-creds.json list --query " '0BwgpG_Gt2nWnTG4zQ1NlYnI2VTA' in parents"
+```
