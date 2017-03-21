@@ -7,6 +7,8 @@ For the first run, the script `bin/init-run.sh` is prepared for you (it's quite 
 
 Now you should be up and running on `127.0.0.1:8000`. You can sign in to admin interface on `127.0.0.1:8000/admin` with username (not email) and password you have created above (`createsuperuser` part). When you kill the server by CTRL+C, you can invoke it again by `python manage.py runserver`. 
 
+*The database will be empty and you won't see e.g. menus as you can see in a production version on http://efektivni-altruismus.cz!* This is because this is a dynamic content stored in the production database. Ask Daniel for a copy of it or some dump data. 
+
 # Structure of a project
 The site is using python `wagtail` CMS and Bootstrap 4.
 
