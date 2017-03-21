@@ -7,8 +7,14 @@ For the first run, the script `bin/init-run.sh` is prepared for you (it's quite 
 
 Now you should be up and running on `127.0.0.1:8000`. You can sign in to admin interface on `127.0.0.1:8000/admin` with username (not email) and password you have created above (`createsuperuser` part). When you kill the server by CTRL+C, you can invoke it again by `python manage.py runserver`. 
 
-# Technologies used
+# Structure of a project
 The site is using python `wagtail` CMS and Bootstrap 4.
+
+Everything regarding the site itself is in `website` directory. `eacr` directory contains settings file in `settings/base.py` and also a `static` directory with all the static assets (CSS, JS, static imgs). 
+
+Templating is easy. There is `eacr/templates/base.html`, which is super important. `homepage` template in `home/templates/home_page.html` inherits from the `base.html` and `blog/templates/*` inherits from `homepage.html. 
+
+There is quite good [wagtail documentation](http://docs.wagtail.io/en/v1.9/). Otherwise it is regular django project, so more about e.g. django templates is [here](https://docs.djangoproject.com/en/1.10/topics/templates/).
 
 # Environment
 We have a single setting file and the configuration for different environment (production, beta, development, ...) are set up by appropriate environment variables. For development, you have `bin/development-env.sh`. You can source all variables from a file by:
