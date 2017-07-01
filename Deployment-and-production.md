@@ -1,5 +1,7 @@
 # Deployment
-We have a deployment with following stack. 
+There is a `main` folder, where there is a git repo from with origin from here. Then there is a `bare.git` repository, which has a `post-receive` hook which:
+1. on `git push deployment master` push to `deploy/production/files`
+2. on `git push deployment beta` push to `deploy/beta/files`
 
 ## Gunicorn
 Wagtail (basically `django` application) is ran by `gunicorn`. This script is invoked by script [gunicorn-start.sh](https://github.com/ea-czech-republic/efektivnialtruismus.cz/blob/master/bin/gunicorn-start.sh). If you run it from command line,
