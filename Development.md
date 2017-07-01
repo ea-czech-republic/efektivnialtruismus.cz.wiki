@@ -9,6 +9,15 @@ Now you should be up and running on `127.0.0.1:8000`. You can sign in to admin i
 
 **The database will be empty and you won't see e.g. menus as you can see in a production version on http://efektivni-altruismus.cz!** This is because menus and posts are considered as a dynamic content stored in the production database. Ask Daniel for a copy of it or some dump data. We don't have it versioned here for security reasons (but it is backed up of course). 
 
+# Problems with sites queries
+When you try to access `/admin`, you are very probably going to see an error `site matching query does not exist` or `NoneType does not have attribute objects`. This can be solved by adding the current site (e.g. `something.efektivni-altruismus.cz` to your `/etc/hosts` (or better, everything):
+
+```
+127.0.0.1 efektivni-altruismus.cz
+127.0.0.1 cfar.efektivni-altruismus.cz
+127.0.0.1 pomahej-efektivne.efektivni-altruismus.cz
+```
+
 # Structure of a project
 The site is using python `wagtail` CMS and Bootstrap 4.
 
