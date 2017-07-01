@@ -14,7 +14,7 @@ set +a
 ```
 
 ## nginx
-The `gunicorn` process ran by the above creates a socket in `run/beta-gunicorn.socket`. Now we need a web server to serve it. For that we use nginx. Config used can be found in backups as `production-efektivni-altruismus` and it is not here for security reasons.
+The `gunicorn` process ran by the above creates a socket in `run/$ENVIRONMENT-gunicorn.socket`. Now we need a web server to serve it. For that we use nginx. Config used can be found in backups as `production-efektivni-altruismus` and it is not here for security reasons.
 
 ## systemd
 The gunicorn script is ran and appropriate nginx server part is enabled by a systemd unit. It can be again found in a backup script `ea-cz-gunicorn@.service`. It can be ran e.g. by:
@@ -27,9 +27,12 @@ systemctl start ea-cz-gunicorn@beta.service
 Our domain and DNS records are on wedos.cz under Daniel Hnyk's account. 
 
 # Hosting details
-We are currently hosted on Daniel Hnyk's Raspberry pi home server. It is lightweight Archlinux ARM. 
+Currently we run on [freeVPS](https://vpsfree.cz/) machine. 8 CPUs, 4GB RAM, 120 GB of space.
 
 # Backups
+We have automatic backups every day at 1am by vpsfree. Can be recovered through VPS administration web (Daniel Hnyk).
+
+## OBSOLETE BACKUPS (NOT WORKING RIGHT NOW)
 Data are backed up to google drive disk every day at 2:30 by [this script](https://github.com/ea-czech-republic/efektivnialtruismus.cz/blob/master/bin/backup_website_data.sh).  The folder with backups can be shared by e.g. this:
 
 ```
