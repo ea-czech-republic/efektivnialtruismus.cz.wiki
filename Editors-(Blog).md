@@ -15,6 +15,12 @@ Use paragraph block in `BODY` part. It supports rich text, links, images etc. In
 
 You can use a `Preview` button to see how the site/blog is going to log and then either save it as a draft, publish it for moderators or publish it live on the site. There are also `Revisions` to see changes of individuals. 
 
+# Adding menu item
+1. In explorer, choose the page you want to display in a menu on some page
+2. Click on `Promote` tab and select check box `Show in menus`.
+3. Go to Settings -> Main/Flat Menu -> Add item 
+4. Here select the page you wanna link to and write a `Link text`
+
 # FAQ
 Q: Post image not showing on the blog index page, even though it is in the body
 When editing the post, you have to go to `Promote` tab and there add a feed image.
