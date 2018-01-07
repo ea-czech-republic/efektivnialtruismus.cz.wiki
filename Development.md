@@ -32,7 +32,7 @@ you should be able to go to e.g. `efektivni-altruismus.cz:8000` in your browser 
 # Structure of a project
 The site is using python `wagtail` CMS and Bootstrap 4.
 
-Everything regarding the site itself is in `website` directory. `eacr` directory contains settings file in `settings/base.py` and also a `static` directory with all the static assets (CSS, JS, static imgs). 
+Everything regarding the site itself is in `website` directory. `eacr` directory contains settings file in `settings/settings.py` and also a `static` directory with all the static assets (CSS, JS, static imgs). 
 
 Templating is easy. There is `eacr/templates/base.html`, which is super important. `homepage` template in `home/templates/home_page.html` inherits from the `base.html` and `blog/templates/*` inherits from `homepage.html. 
 
