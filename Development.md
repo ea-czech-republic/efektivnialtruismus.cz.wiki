@@ -15,7 +15,7 @@ When you try to access `127.0.0.1:8000/admin`, you are very probably going to se
 ```
 127.0.0.1 efektivni-altruismus.cz
 127.0.0.1 cfar.efektivni-altruismus.cz
-127.0.0.1 theses.efektivni-altruismus.cz
+127.0.0.1 effectivethesis.com
 127.0.0.1 pomahej-efektivne.efektivni-altruismus.cz
 ```
 
