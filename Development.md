@@ -3,7 +3,7 @@ First clone the repository.
 
 You have to have `python3` in your `$PATH`. Production version is running on 3.6, but anything 3.2+ _should_ work, although not tested at all.
 
-To prepare an environment, the script in `bin/init-run.sh` is prepared for you (it's quite short). You need to run it only once. 
+To prepare an environment, the script in `bin/init-run.sh` is prepared for you (it's quite short). You need to run it only once. It should create a virtual environment and install all necessary packages in it. You could run those commands on your own as well.  
 
 Then go to `website` directory and run `python manage.py runserver`. Now you should be up and running on `127.0.0.1:8000`. When you kill the server by CTRL+C, you can invoke it again by `python manage.py runserver`. 
 
